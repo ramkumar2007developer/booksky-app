@@ -1,7 +1,5 @@
 # 📚 Booksky
 
-![Booksky preview](./screenshot.png)
-
 A simple and responsive book collection web application built with HTML, CSS, and JavaScript. Booksky lets users add books with a title, author, and description, then remove books from the collection whenever they like.
 
 ## ✨ Key Features
