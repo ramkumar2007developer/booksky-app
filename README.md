@@ -1,32 +1,55 @@
-# booksky-app
-📚 BookSky App..
+# 📚 Booksky
 
-BookSky is an interactive book management web application developed using HTML, CSS, and JavaScript. It allows users to search for new books, add book details, view their collection, and delete books through a simple and attractive interface.
+![Booksky preview](./screenshot.png)
 
-🚀 Features:
+A simple and responsive book collection web application built with HTML, CSS, and JavaScript. Booksky lets users add books with a title, author, and description, then remove books from the collection whenever they like.
 
-🔍 Search for new books using the search option
+## ✨ Key Features
 
-➕ Add books with title, author, and description
+- 📖 **Book Collection** – Display saved books in a clean card-based layout.
+- ➕ **Add Books** – Add a book title, author, and short description through a popup form.
+- 🗑️ **Delete Books** – Remove books from the collection with one click.
+- 🔍 **Search Book** – Open an external online book-search resource from the header.
+- 🪟 **Popup Form** – Use the floating action button to open or close the add-book form.
+- 📱 **Responsive Layout** – Adapt the interface for different screen sizes.
+- 🎨 **Simple Visual Design** – Use a bright accent color, dark book cards, and clear controls.
 
-📖 Display books dynamically as cards
+## 🛠️ Technologies Used
 
-🗑️ Delete books from the collection
+- HTML5
+- CSS3
+- JavaScript (ES6)
 
-⚡ Dynamic updates without page refresh
+## 📁 Project Structure
 
-🎨 Responsive and user-friendly design
+```text
+booksky app/
+├── index.html   # Application markup
+├── style.css    # Layout and visual styles
+├── script.js    # Add, delete, popup, and search behavior
+└── README.md    # Project documentation
+```
 
+## 🚀 Getting Started
 
-🛠️ Technologies Used:
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
 
-HTML5 – Creating the structure of the application
+No build tools or dependencies are required.
 
-CSS3 – Designing the layout and user interface
+## 💡 How to Use
 
-JavaScript – Implementing search, add, delete, and interactive features
+1. Select the **+** button to open the add-book form.
+2. Enter the book title, author, and description.
+3. Select **ADD** to create a new book card.
+4. Select **Delete** on a card to remove it.
+5. Select **Search Book** to visit the external book-search page.
 
+## 🖼️ Add a Preview Image
 
-🎯 Project Objective:
+To display a project screenshot at the top of this README, save an image named `screenshot.png` in the project folder. The image will then appear automatically below the title.
 
-The objective of BookSky is to build a simple digital platform for managing books and demonstrate front-end development skills using HTML, CSS, and JavaScript.
+## 📄 License
+
+This project is available for learning and personal use.
